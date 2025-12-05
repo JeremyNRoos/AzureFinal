@@ -21,7 +21,7 @@ Before running this application, ensure you have:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/JeremyNRoos/AzureFinal/new/master?filename=README.md
+   git clone https://github.com/JeremyNRoos/AzureFinal
    cd BalancedSoccerTeams
    ```
 
